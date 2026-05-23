@@ -1,0 +1,28 @@
+﻿@model Doctor
+
+<div class="container">
+
+    <h3>Complete Enroll Doctor: @Model.Specialization</h3>
+
+    <form method="post">
+        <input type="hidden" name="Id" value="@Model.Id" />
+        <div class="mb-3">
+            <label for="Name" class="form-label">Name</label>
+            <input type="text" name="name" class="form-control" id="Name">
+            
+        </div>
+        <div class="mb-3">
+            <label for="Specialization" class="form-label">Specialization</label>
+            <input type="text" name="Specialization" class="form-control" id="Specialization">
+            
+        </div>
+        <div class="mb-3">
+            <label for="EndTime" class="form-label">EndTime</label>
+            <input type="datetime-local" name="Date" class="form-control" id="EndTime">
+            
+        </div>
+       
+        <button type="submit" class="btn btn-primary">Submit</button>
+    </form>
+
+</div>
